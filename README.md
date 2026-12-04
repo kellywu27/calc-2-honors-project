@@ -1,6 +1,6 @@
-+=+= CALCULUS II HONORS PROJECT: NUMERICAL INTEGRATION SIMULATOR =+=+
+=+=+= CALCULUS II HONORS PROJECT: NUMERICAL INTEGRATION SIMULATOR =+=+=
 
-- FILE INFO -
+=- FILE INFO -=
 
 | `include/Expression.h` & `src/Expression.cpp` | - read & evaulate inputted math expressions
 | `include/Integration.h` & `src/Integration.cpp` | - compute the different numerical integration methods
@@ -10,7 +10,7 @@
 | `include/Tests.h`, `src/Tests.cpp` | - check expressions, formulas, & handle errors
 | `src/main.cpp` | - launch menu / tests
 
-- HOW TO USE -
+=- HOW TO USE -=
 
 1) run program and select **1** to try a built-in example, **3** for help/info, or **2** to input your own custom function
 2) when inputting a custom function, enter your own lower/upper bounds (constants like `pi` or `pi/2` are ok)
@@ -19,7 +19,7 @@
 5) review the tables. when prompted, enter Y to save your table as a CSV file or N for no.
 6) return to the menu, exit, or try another integral!
 
-- THE MATH -
+=- THE MATH -=
 
 each integration is divided into `n` subintervals of `h=(b-a)/n` width. 
 in each grid, the program computes every single method with *one* pass.
@@ -27,14 +27,14 @@ sums are stored in `long doubles` to limit rounding.
 it then evaluates the typed formula **2n+1** times.
 it does NOT rerun the expression parser for all points.
 
-- ADDITIONAL INFO -
+=- ADDITIONAL INFO -=
 
-+ angle inputs for trig functions are in **radians**!
-+ function names are case-insensitive
-+ use parentheses in functions (`sin(x)` not `sin x`)
-+ implicit multiplication works (`2x`, `3(x+1)`, `sin(x)cos(x)`)
-+ absolute error is only generated for custom functions if the exact value is manually inputted
-+ numerical methods cannot detect all discontinuities between points
+- angle inputs for trig functions are in **radians**!
+- function names are case-insensitive
+- use parentheses in functions (`sin(x)` not `sin x`)
+- implicit multiplication works (`2x`, `3(x+1)`, `sin(x)cos(x)`)
+- absolute error is only generated for custom functions if the exact value is manually inputted
+- numerical methods cannot detect all discontinuities between points
 
 thank you for reading!
 ฅ^•ﻌ•^ฅ
