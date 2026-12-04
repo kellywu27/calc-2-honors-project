@@ -2,13 +2,13 @@
 
 =- FILE INFO -=
 
--| `include/Expression.h` & `src/Expression.cpp` | - read & evaulate inputted math expressions
--| `include/Integration.h` & `src/Integration.cpp` | - compute the different numerical integration methods
--| `include/Examples.h` & `src/Examples.cpp` | - define the built-in example integrals (w/ exact values)
--| `include/Results.h`, `src/Results.cpp` | - print tables, report errors, & export CSV files
--| `include/App.h`, `src/App.cpp` | - handle menu, prompts, invalid input, & user choices
--| `include/Tests.h`, `src/Tests.cpp` | - check expressions, formulas, & handle errors
--| `src/main.cpp` | - launch menu / tests
+- | `include/Expression.h` & `src/Expression.cpp` | - read & evaulate inputted math expressions
+- | `include/Integration.h` & `src/Integration.cpp` | - compute the different numerical integration methods
+- | `include/Examples.h` & `src/Examples.cpp` | - define the built-in example integrals (w/ exact values)
+- | `include/Results.h`, `src/Results.cpp` | - print tables, report errors, & export CSV files
+- | `include/App.h`, `src/App.cpp` | - handle menu, prompts, invalid input, & user choices
+- | `include/Tests.h`, `src/Tests.cpp` | - check expressions, formulas, & handle errors
+- | `src/main.cpp` | - launch menu / tests
 
 =- HOW TO USE -=
 
