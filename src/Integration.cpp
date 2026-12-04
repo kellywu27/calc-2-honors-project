@@ -1,4 +1,4 @@
-// compute the 5 numerical integration approxs.
+// compute the approximations
 
 #include "Integration.h"
 

@@ -36,7 +36,7 @@ void displayResults(const std::vector<Result>& results,
     }
 
     if (hasExact) {
-        std::cout << "\nExact answer: " << exact << "\n\n - ABSOLUTE ERRORS - (smaller = better) \n";
+        std::cout << "\nExact answer: " << exact << "\n\n - ABSOLUTE ERRORS -\n";
         printHeader();
         for (const Result& result : results) {
             std::cout << std::left << std::setw(8) << result.subdivisions;

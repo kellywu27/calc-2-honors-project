@@ -46,7 +46,7 @@ double askConstant(const std::string& prompt) {
 
 int askSubdivisions() {
     while (true) {
-        std::string answer = ask("Even subdivisions, n[8]: ");
+        std::string answer = ask("Subdivision count [n] (must be even, default = 8): ");
         if (answer.empty()) return 8;
         try {
             std::size_t end = 0;
@@ -71,8 +71,10 @@ void showHelp() {
               << "n, 2n, 4n, and 8n (up to 1,000,000 subdivisions)\n\n"
               << "Provide exact values to find absolute error.\n"
               << "\n"
-              << "NOTE: Function must be finite at sampled points.\n"
-              << "Numerical sampling cannot detect all discontinuities!\n";
+              << "NOTES: Function must be finite at sampled points.\n"
+              << "Numerical sampling cannot detect all discontinuities!\n"
+              << "Smaller absolute error = more accurate!\n";
+
 }
 
 void runCalculation(const std::string& formula, double lower, double upper,

@@ -1,4 +1,4 @@
-// print tables, report errors & export CSV files
+// print tables, report errors, & export CSV files
 
 #ifndef RESULTS_H
 #define RESULTS_H

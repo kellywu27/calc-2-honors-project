@@ -1,4 +1,4 @@
-// define the 7 solvable test integrals
+// define the 7 test integrals
 
 #include "Examples.h"
 #include <cmath>

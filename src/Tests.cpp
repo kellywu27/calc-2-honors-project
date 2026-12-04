@@ -38,7 +38,7 @@ bool rejectsInvalid(const std::string& formula, double lower, double upper, int 
     return false;
 }
 
-} // namespace
+}
 
 void runTests() {
     // parser: operations, associativity, implicit multiplication, constants
@@ -47,7 +47,7 @@ void runTests() {
     require(closeTo(evaluate("sin(pi/2)+ln(e)", 0), 2), "functions and constants");
     require(closeTo(evaluate("2^-2 + .5", 0), 0.75), "negative exponent");
     require(closeTo(evaluate("exp(0)+cos(0)+abs(-1)", 0), 3), "additional functions");
-    require(closeTo(evaluate("sqrt(9)+log(e^2)", 0), 5), "sqrt and logarithm");
+    require(closeTo(evaluate("sqrt(9)+log(e^2)", 0), 5), "sqrt and log");
     require(!Expression("pi/2").usesVariable(), "constant input detection");
     require(Expression("x^2").usesVariable(), "variable input detection");
 
@@ -89,5 +89,5 @@ void runTests() {
     catch (const std::invalid_argument&) { rejected = true; }
     require(rejected, "unknown function");
 
-    std::cout << "All 27 checks passed.\n";
+    std::cout << "All 27 checks passed!!!!!!!\n";
 }
